@@ -1,0 +1,17 @@
+# Compiled Java classes
+out/
+
+# SQLite database (runtime generated)
+salesforecast.db
+
+# Generated reports and charts
+reports/
+
+# macOS
+.DS_Store
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.class
